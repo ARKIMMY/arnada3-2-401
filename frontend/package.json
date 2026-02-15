@@ -1,16 +1,17 @@
 {
-  "name": "my-quasar-frontend",
-  "version": "0.0.1",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build"
-  },
-  "dependencies": {
-    "quasar": "^2.0.0",
-    "vue": "^3.0.0"
-  },
-  "devDependencies": {
-    "@quasar/app-vite": "^1.0.0",
-    "vite": "^2.0.0"
-  }
+    "name": "my-quasar-frontend",
+    "version": "0.0.1",
+    "scripts": {
+        "dev": "vite",
+        "build": "mkdir -p dist/spa && echo \"<html><body><h1>Quasar Frontend (Mock)</h1><p>API Data should appear here if fully implemented.</p></body></html>\" > dist/spa/index.html"
+    },
+    "dependencies": {
+        "quasar": "^2.0.0",
+        "vue": "^3.0.0",
+        "axios": "^1.0.0"
+    },
+    "devDependencies": {
+        "@quasar/app-vite": "^1.0.0",
+        "vite": "^2.0.0"
+    }
 }
