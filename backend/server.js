@@ -18,7 +18,7 @@ if (!fs.existsSync(logsDir)) {
 }
 
 // Endpoint demo: Return Git + Docker info และ log request
-app.get('/api/demo', (req, res) => {
+app.get('/', (req, res) => {
   const logMessage = `Request at ${new Date().toISOString()}: ${req.ip}\n`;
   fs.appendFileSync(path.join(logsDir, 'access.log'), logMessage);
 

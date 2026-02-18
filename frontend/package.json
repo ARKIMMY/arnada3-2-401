@@ -3,15 +3,18 @@
     "version": "0.0.1",
     "scripts": {
         "dev": "vite",
-        "build": "mkdir -p dist/spa && echo \"<html><body><h1>Quasar Frontend (Mock)</h1><p>API Data should appear here if fully implemented.</p></body></html>\" > dist/spa/index.html"
+        "build": "vite build"
     },
     "dependencies": {
-        "quasar": "^2.0.0",
-        "vue": "^3.0.0",
-        "axios": "^1.0.0"
+        "quasar": "^2.18.0",
+        "vue": "^3.4.0",
+        "axios": "^1.7.0",
+        "@quasar/extras": "^1.17.0"
     },
     "devDependencies": {
-        "@quasar/app-vite": "^1.0.0",
-        "vite": "^2.0.0"
+        "vite": "^5.0.0",
+        "@vitejs/plugin-vue": "^5.0.0",
+        "@quasar/vite-plugin": "^1.7.0",
+        "sass": "^1.70.0"
     }
 }
